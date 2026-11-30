@@ -18,7 +18,7 @@ def run_web():
 threading.Thread(target=run_web, daemon=True).start()
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    await update.message.reply_text("🔮 Bienvenido a ECLIPSE - Almas de Eclipses 🔮\n\nYa estoy encendido. Pronto habrá lotería aquí.")
+    await update.message.reply_text("🔮 Bienvenido a ECLIPSE - Almas de Eclipses 🔮\n\nYa estoy encendido. Pronto habrá mushasho encuerado aquí.")
 
 app = ApplicationBuilder().token(TOKEN).build()
 app.add_handler(CommandHandler("start", start))
