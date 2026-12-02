@@ -1,0 +1,95 @@
+{
+  "5764538392": {
+    "nivel": 4,
+    "fragmentos": 46,
+    "monedas": 3002958650,
+    "eclipse": "Eclipse Diamante 💎",
+    "inventario": [
+      "Mini Demonio",
+      "Fragmento"
+    ],
+    "banco": 70,
+    "signo": "Sagitario ♐",
+    "coleccion": [
+      "Espejo Mágico 🪞",
+      "🦉 Búho Lunar",
+      "🌌 Fondo Galaxia",
+      "🌌 Fondo Galaxia",
+      "🔮 Amuleto",
+      "🧪 Poción de Luna",
+      "🌑 Eclipse Negro",
+      "💎 Eclipse Diamante",
+      "⭐ Fragmento",
+      "💎 Cofre Chiquito",
+      "👑 Cofre Grande",
+      "📜 Historia Secreta",
+      "🫔 Tamal",
+      "🫔 Tamal",
+      "⭐ Fragmento",
+      "🫔 Tamal",
+      "☕ Café de Olla",
+      "⭐ Fragmento",
+      "👑 Cofre Grande",
+      "🫔 Tamal",
+      "🦉 Búho Lunar"
+    ],
+    "mascota": "Búho Lunar 🦉",
+    "historial": [
+      "🛍️ Compraste 🦉 Búho Lunar en el Changarro",
+      "🛍️ Compraste 🫔 Tamal en el Changarro",
+      "🛍️ Compraste 👑 Cofre Grande en el Changarro",
+      "🛍️ Compraste ⭐ Fragmento en el Changarro",
+      "🛍️ Compraste ☕ Café de Olla en el Changarro",
+      "🛍️ Compraste 🫔 Tamal en el Changarro"
+    ],
+    "ultimo_recibo": {
+      "nombre": "🦉 Búho Lunar",
+      "msg_extra": "Tu nueva mascota: Búho Lunar 🦉 ¡Te va a acompañar! 🐾",
+      "antes": 3002962650,
+      "precio": 4000
+    }
+  },
+  "6078537126": {
+    "nivel": 1,
+    "fragmentos": 15,
+    "monedas": 3000150,
+    "eclipse": "🌑 Eclipse Nuevo",
+    "inventario": []
+  },
+  "5559814408": {
+    "nivel": 1,
+    "fragmentos": 15,
+    "monedas": 2999620,
+    "eclipse": "🌑 Eclipse Nuevo",
+    "inventario": [
+      "Mini Demonio"
+    ]
+  },
+  "5546129681": {
+    "nivel": 1,
+    "fragmentos": 15,
+    "monedas": 3000120,
+    "eclipse": "🌑 Eclipse Nuevo",
+    "inventario": []
+  },
+  "8683255525": {
+    "nivel": 1,
+    "fragmentos": 15,
+    "monedas": 2999670,
+    "eclipse": "🌑 Eclipse Nuevo",
+    "inventario": [
+      "Caja Misteriosa",
+      "Gato Sombra"
+    ]
+  },
+  "8946353345": {
+    "nivel": 1,
+    "eclipse": "Nuevo",
+    "fragmentos": 0,
+    "monedas": 100,
+    "signo": "Sin elegir ✨",
+    "banco": 0,
+    "historial": [],
+    "inventario": []
+  }
+}
