@@ -1,14 +1,14 @@
 {
   "5764538392": {
-    "nivel": 4,
-    "fragmentos": 46,
-    "monedas": 3002958650,
+    "nivel": 6,
+    "fragmentos": 17,
+    "monedas": 3002963953,
     "eclipse": "Eclipse Diamante 💎",
     "inventario": [
       "Mini Demonio",
       "Fragmento"
     ],
-    "banco": 70,
+    "banco": 370,
     "signo": "Sagitario ♐",
     "coleccion": [
       "Espejo Mágico 🪞",
@@ -31,22 +31,67 @@
       "⭐ Fragmento",
       "👑 Cofre Grande",
       "🫔 Tamal",
-      "🦉 Búho Lunar"
+      "🦉 Búho Lunar",
+      "🧪 Poción de Luna"
     ],
     "mascota": "Búho Lunar 🦉",
     "historial": [
-      "🛍️ Compraste 🦉 Búho Lunar en el Changarro",
-      "🛍️ Compraste 🫔 Tamal en el Changarro",
-      "🛍️ Compraste 👑 Cofre Grande en el Changarro",
-      "🛍️ Compraste ⭐ Fragmento en el Changarro",
-      "🛍️ Compraste ☕ Café de Olla en el Changarro",
-      "🛍️ Compraste 🫔 Tamal en el Changarro"
+      "🎁 Recompensa +200 monedas",
+      "🏛️ Retiraste 100 monedas del banco",
+      "💰 Guardaste 100 monedas en el banco",
+      "🏛️ Retiraste 100 monedas del banco",
+      "🏛️ Retiraste 100 monedas del banco",
+      "🌳 Expedición Bosque: +221 monedas, +2 frag",
+      "🌳 Expedición Bosque: +253 monedas, +1 frag",
+      "🌳 Expedición Bosque: +262 monedas, +2 frag",
+      "🌳 Expedición Bosque: +267 monedas, +1 frag",
+      "🎁 Recompensa +200 monedas",
+      "🎁 Recompensa +200 monedas",
+      "🎁 Recompensa +200 monedas",
+      "🎁 Recompensa +200 monedas",
+      "🎁 Recompensa +200 monedas",
+      "🎁 Recompensa diaria +50 monedas",
+      "🎁 Recompensa diaria +50 monedas",
+      "🎁 Recompensa diaria +50 monedas",
+      "🎁 Recibiste 500 monedas de Liius (5764538392)",
+      "🎁 Regalaste 500 monedas a 5764538392",
+      "🎁 Recibiste 800 monedas de Liius (5764538392)"
     ],
     "ultimo_recibo": {
-      "nombre": "🦉 Búho Lunar",
-      "msg_extra": "Tu nueva mascota: Búho Lunar 🦉 ¡Te va a acompañar! 🐾",
-      "antes": 3002962650,
-      "precio": 4000
+      "nombre": "🧪 Poción de Luna",
+      "msg_extra": "⭐ Ganaste 5 fragmentos",
+      "antes": 3002958650,
+      "precio": 800
+    },
+    "ultima_recompensa": 1796325647,
+    "energia": 20,
+    "experiencia": 0,
+    "rango": "🧭 Explorador",
+    "expediciones_hechas": 4,
+    "protegido": false,
+    "arqueologia": {
+      "nivel_arq": 1,
+      "exp_arq": 0,
+      "herramientas": [],
+      "equipo": {
+        "principal": null,
+        "secundaria": null,
+        "accesorio": null
+      },
+      "excavaciones_hechas": 0,
+      "zonas_descubiertas": [],
+      "hallazgos": [],
+      "diario": [],
+      "reliquias_restauradas": []
+    },
+    "mision_actual": {
+      "zona": "verdalia",
+      "etapa": 2,
+      "hallazgos": [
+        "🪙 Moneda Antigua"
+      ],
+      "evento": "camara",
+      "accion": "inscripciones"
     }
   },
   "6078537126": {
@@ -80,7 +125,17 @@
     "inventario": [
       "Caja Misteriosa",
       "Gato Sombra"
-    ]
+    ],
+    "historial": [],
+    "coleccion": [],
+    "banco": 0,
+    "mascota": "Sin mascota 🥺",
+    "signo": "Sin elegir ✨",
+    "energia": 100,
+    "experiencia": 0,
+    "rango": "🌱 Recién llegado",
+    "expediciones_hechas": 0,
+    "protegido": false
   },
   "8946353345": {
     "nivel": 1,
@@ -91,5 +146,16 @@
     "banco": 0,
     "historial": [],
     "inventario": []
+  },
+  "8217097248": {
+    "monedas": 0,
+    "fragmentos": 0,
+    "banco": 0,
+    "nivel": 1,
+    "mascota": "Sin mascota 🥺",
+    "eclipse": "Eclipse Rosa 🌸",
+    "signo": "Sin elegir ✨",
+    "coleccion": [],
+    "historial": []
   }
 }
